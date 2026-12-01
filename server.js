@@ -130,9 +130,12 @@ client.on(Events.InteractionCreate, async interaction => {
 });
 
 client.once(Events.ClientReady, c => console.log(`Discord bot ready: ${c.user.tag}`));
-client.login(process.env.DISCORD_BOT_TOKEN).catch(err => {
+
+const token = (process.env.DISCORD_BOT_TOKEN || "").trim();
+console.log("token exists:", !!token, "| length:", token.length, "| dots:", token.split(".").length - 1);
+
+client.login(token).catch(err => {
   console.error("Discord login failed:", err.message);
-  process.exit(1);
 });
 
 app.listen(PORT, () => console.log(`Albarq website running on http://localhost:${PORT}`));
