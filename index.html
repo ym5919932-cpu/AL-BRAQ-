@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#070b13">
+  <title>البرق | بوابة التقديم</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient"></div>
+  <header class="nav wrap">
+    <a class="brand" href="#"><span class="bolt">ϟ</span><span>الـبـرق<small>ALBARQ COMMUNITY</small></span></a>
+    <a class="nav-link" href="#apply">التقديم <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero wrap">
+      <div class="hero-copy">
+        <div class="eyebrow"><i></i> بوابة الانضمام الرسمية</div>
+        <h1>كن جزءاً من<br><span>قوة البرق</span></h1>
+        <p>مكانك بيننا يبدأ بخطوة. قدّم طلبك، وفريق البرق بيراجعه ويرسل لك النتيجة عبر ديسكورد.</p>
+        <a class="primary" href="#apply">ابدأ التقديم <b>←</b></a>
+        <div class="trust"><span class="pulse"></span> نظام تقديم مباشر مرتبط بديسكورد</div>
+      </div>
+      <div class="hero-art" aria-label="شعار البرق">
+        <div class="ring ring-one"></div><div class="ring ring-two"></div>
+        <div class="emblem"><span>ϟ</span></div>
+        <div class="art-caption">ALBARQ <b>⚡</b></div>
+      </div>
+    </section>
+
+    <section class="steps wrap">
+      <div><span>01</span><b>عبّئ النموذج</b><small>اكتب معلوماتك بوضوح</small></div>
+      <div><span>02</span><b>مراجعة الإدارة</b><small>يصل طلبك لروم التقديم</small></div>
+      <div><span>03</span><b>استلم النتيجة</b><small>توصلك رسالة في ديسكورد</small></div>
+    </section>
+
+    <section class="apply-section wrap" id="apply">
+      <div class="section-heading">
+        <div class="eyebrow"><i></i> APPLICATION FORM</div>
+        <h2>قدّم <span>الآن</span></h2>
+        <p>تأكد من صحة بيانات ديسكورد حتى نقدر نرسل لك الرد.</p>
+      </div>
+      <form id="applicationForm" class="form-card">
+        <div class="form-grid">
+          <label>الاسم الكامل<input name="fullName" maxlength="80" placeholder="اكتب اسمك" required></label>
+          <label>اسمك في ديسكورد<input name="discordName" placeholder="مثال: user" required></label>
+          <label>Discord User ID<input name="discordId" inputmode="numeric" placeholder="17 إلى 20 رقم" pattern="[0-9]{17,20}" required><small>للحصول عليه فعّل وضع المطوّر في ديسكورد ثم انسخ معرّف حسابك.</small></label>
+          <label>العمر<input name="age" type="number" min="13" max="99" placeholder="عمرك" required></label>
+          <label class="full">القسم المطلوب
+            <select name="category" required>
+              <option value="">اختر القسم</option>
+              <option>الإدارة</option><option>الإشراف</option><option>العسكرية</option><option>عضو</option><option>أخرى</option>
+            </select>
+          </label>
+          <label class="full">ليش تبي تنضم إلى البرق؟
+            <textarea name="reason" rows="5" maxlength="1200" placeholder="اكتب نبذة عنك وسبب تقديمك..." required></textarea>
+          </label>
+        </div>
+        <button class="primary submit" type="submit">إرسال الطلب <b>←</b></button>
+        <p id="formMessage" class="message" role="status"></p>
+        <div class="privacy">⚡ بيانات التقديم تُستخدم لمراجعة طلب الانضمام فقط.</div>
+      </form>
+    </section>
+  </main>
+  <footer class="wrap"><span>© 2026 ALBARQ</span><span>صُنع بفخر لمجتمع البرق ⚡</span></footer>
+  <script src="app.js"></script>
+</body>
+</html>
